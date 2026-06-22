@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/tab_home" />
+    <item
+        android:id="@+id/nav_discover"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="@string/tab_discover" />
+    <item
+        android:id="@+id/nav_create"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/tab_create" />
+    <item
+        android:id="@+id/nav_messages"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="@string/tab_messages" />
+    <item
+        android:id="@+id/nav_me"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/tab_me" />
+</menu>

@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_message.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_publish.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_publish.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_discover.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_discover.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\fragment_feed.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\fragment_feed.xml"
+    },
+    {
+        "merged": "com.example.xiaohongshu.app-mergeDebugResources-28:/layout/activity_main.xml",
+        "source": "com.example.xiaohongshu.app-main-31:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\item_note_card.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\item_note_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-mergeDebugResources-28:\\layout\\activity_note_detail.xml",
+        "source": "C:\\Users\\HP\\.gradle\\daemon\\8.0\\com.example.xiaohongshu.app-main-31:\\layout\\activity_note_detail.xml"
+    }
+]
